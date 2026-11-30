@@ -15,7 +15,7 @@ joblib = "^1.6.0"
 numpy = "^2.4.6"
 pandas = ">=3.1.1,<4"
 pandera = "^0.36.0"
-pydantic = "^2.14.3"
+pydantic = "^2.14.4"
 utilities = {path = "../utilities/", develop = true}
 
 [dependency-groups]

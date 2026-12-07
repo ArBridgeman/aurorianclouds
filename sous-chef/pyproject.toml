@@ -21,11 +21,11 @@ pint = ">=0.25.3,<0.26"
 pydantic = ">=2.14.4,<3"
 python-Levenshtein = ">=0.27.5,<0.28"
 pytz = ">=2026.6"
-regex = ">=2026.11.19,<2027"
+regex = ">=2026.11.25,<2027"
 structlog = ">=26.1.0,<27"
 termcolor = ">=3.3.0,<4"
 utilities = {path = "../utilities", develop = true}
-uvicorn = {extras = ["standard"], version = ">=0.54.0,<0.55"}
+uvicorn = {extras = ["standard"], version = ">=0.55.0,<0.56"}
 
 [dependency-groups]
 dev = [
